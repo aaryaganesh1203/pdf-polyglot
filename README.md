@@ -1,0 +1,111 @@
+# pdf-polyglot
+
+**PDF text that just works, in every language you ship.**
+
+An add-on for [pdf-lib](https://github.com/Hopding/pdf-lib) and
+[@cantoo/pdf-lib](https://www.npmjs.com/package/@cantoo/pdf-lib) that joins
+letters, orders right-to-left text and wraps lines correctly. Tested with 30
+languages:
+
+![The same line in 30 languages, drawn with pdf-polyglot, pdf-lib and @cantoo/pdf-lib](languages.png)
+
+### Scores
+
+40 lines in 31 languages: Article 1 of the Universal Declaration of Human Rights in
+30 languages, and 10 invoice lines with prices, numbers and brackets.
+
+| | Drawn correctly | Copied correctly | Lines drawn with no mistakes |
+|---|---|---|---|
+| **pdf-polyglot** 0.1.0 | 100% | 99.8% | 40 of 40 |
+| @cantoo/pdf-lib 2.11.1 | 93.2% | 94.9% | 28 of 40 |
+| pdf-lib 1.17.1 | 66.1% | 73.6% | 16 of 40 |
+
+- **Drawn correctly:** each line is cut into word-size pieces and compared with the
+  same line drawn by MuPDF and by Windows' own text engine. Every tool gets the
+  better of the two results.
+- **Copied correctly:** the text that comes back when it is copied in Chrome's PDF engine.
+- pdf-lib crashes on 6 of the 40 lines, which count as 0. Without them it draws 77.8% correctly.
+- @cantoo/pdf-lib uses the setup its README recommends. Its mistakes are mostly in
+  Arabic, Persian, Hebrew with numbers, Bengali, Burmese and Amharic.
+- All three draw Spanish, French, German, Polish, Russian, Greek and Chinese correctly.
+
+We wrote this test and the invoice lines ourselves, and used its first run to fix a bug in
+pdf-polyglot. It covers one font per language and has not been checked by native readers.
+Run it yourself: `cd benchmark && npm install && npm start`, then see `score.py`.
+The declaration texts come from [eric-muller/udhr](https://github.com/eric-muller/udhr).
+
+> Early version. If text in your language looks wrong, please open an issue with
+> the text and the font you used.
+
+Not on npm yet. Install it from GitHub:
+
+```
+npm install github:aaryaganesh1203/pdf-polyglot pdf-lib
+```
+
+```js
+import { PDFDocument } from 'pdf-lib';
+import { embedPolyglotFont } from 'pdf-polyglot';
+
+const doc = await PDFDocument.create();
+const page = doc.addPage();
+const font = embedPolyglotFont(doc, ttfBytes);
+
+font.drawText(page, 'שלום עולם 2026', { x: 50, y: 700, size: 24 });
+await doc.save();
+```
+
+`ttfBytes` is the content of a `.ttf` font that covers your language, such as one
+of the [Noto fonts](https://fonts.google.com/noto). Works in Node.js 20.17 or
+newer and in browsers (tested with Vite). TypeScript types are included.
+
+In a CommonJS project, load it with `await import('pdf-polyglot')`, because
+`require()` does not work. You can still `require()` pdf-lib itself.
+
+### Wrapping and alignment
+
+```js
+const box = { x: 50, y: 700, size: 12, maxWidth: 300 };
+const { height } = font.drawText(page, longText, box);
+font.drawText(page, 'Next paragraph', { ...box, y: box.y - height });
+```
+
+![Wrapped paragraphs in five languages](wrapping.png)
+
+| Option | Meaning |
+|---|---|
+| `x`, `y` | Left edge, and baseline of the first line |
+| `size` | Font size in points, 12 by default |
+| `maxWidth` | Wrap lines to this width. Thai wraps between words |
+| `lineHeight` | Distance between lines. Uses the font's own by default |
+| `align` | `'start'` (default), `'left'`, `'center'` or `'right'`. `'start'` is right for right-to-left text |
+| `direction` | `'ltr'` or `'rtl'`. Detected by default |
+| `color` | A pdf-lib color |
+
+`font.measureText(text, options)` returns `{ width, height, lineCount }` without
+drawing. Only the characters you use are stored in the PDF.
+
+Shaping is done by [HarfBuzz](https://www.npmjs.com/package/harfbuzzjs) and text
+direction by [bidi-js](https://www.npmjs.com/package/bidi-js).
+
+## Known gaps
+
+- No justified text, hyphenation or automatic page breaks.
+- You choose the font. One font per call, with no automatic fallback to a second.
+- `.ttf` only: no `.otf` (CFF), `.ttc` or web fonts.
+- Copying works in Chrome's PDF engine, but lines that mix left-to-right and
+  right-to-left text can come out in a different order. Firefox's reader flips
+  brackets in right-to-left text and adds a few spaces in Hindi and Thai. The
+  page itself looks right.
+- No form fields and no rotation.
+- Adds about 0.4 MB (compressed) to a website, including pdf-lib.
+
+## Development
+
+```
+npm install
+npm test
+```
+
+To run the try-it page on your computer: `cd playground && npm install && npm run dev`
+(run `npm install` in the main folder first).

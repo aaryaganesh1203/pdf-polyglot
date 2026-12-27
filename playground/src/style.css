@@ -1,0 +1,91 @@
+@import '@fontsource-variable/schibsted-grotesk';
+
+/* A print shop's cutting mat, with two proofs lying on it. */
+:root {
+  --mat: #175c4c;
+  --mat-line: #226757;
+  --mat-text: #e9f5ef;
+  --paper: #ffffff;
+  --ink: #12302a;
+  --pen: #c1271b;
+  --marker: #ffdc52;
+  --cell: 28px;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 40px clamp(16px, 4vw, 56px) 56px;
+  color: var(--mat-text);
+  background-color: var(--mat);
+  background-image:
+    linear-gradient(var(--mat-line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--mat-line) 1px, transparent 1px);
+  background-size: var(--cell) var(--cell);
+  font: 400 17px/1.5 'Schibsted Grotesk Variable', system-ui, sans-serif;
+}
+
+header { max-width: 46rem; margin-bottom: 36px; }
+h1 { margin: 0 0 12px; font-size: clamp(1.9rem, 4.2vw, 3rem); font-weight: 800; line-height: 1.08; letter-spacing: -0.02em; text-wrap: balance; }
+header p { margin: 0; max-width: 40rem; }
+
+main { display: grid; grid-template-columns: minmax(250px, 320px) minmax(0, 1fr); gap: 32px 40px; align-items: start; }
+
+form { display: grid; gap: 6px; }
+label { font-weight: 600; }
+select, textarea, input[type='file'] {
+  width: 100%;
+  margin-bottom: 14px;
+  padding: 10px 12px;
+  border: 2px solid var(--ink);
+  border-radius: 4px;
+  background: var(--paper);
+  color: var(--ink);
+  font: inherit;
+}
+textarea { resize: vertical; font-size: 1.15rem; line-height: 1.7; }
+input[type='file'] { font-size: 0.9rem; }
+
+#sheets { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 28px; }
+figure { margin: 0; min-width: 0; }
+figcaption { margin-bottom: 8px; font-weight: 700; font-size: 1.15rem; }
+.paper { position: relative; background: var(--paper); box-shadow: 0 1px 0 #0d3a30, 3px 5px 0 #10493c; }
+#before .paper { transform: rotate(-0.7deg); }
+canvas { display: block; width: 100%; aspect-ratio: 420 / 200; }
+.message {
+  position: absolute; inset: 0; display: grid; place-content: center;
+  margin: 0; padding: 24px; color: var(--ink); font-weight: 600; text-align: center;
+}
+.message:empty { display: none; }
+.failed .message { color: var(--pen); }
+.busy canvas { opacity: 0.35; }
+.download { display: inline-block; margin-top: 12px; }
+.download[hidden] { display: none; }
+
+/* The proofreader's remark. */
+#note {
+  grid-column: 1 / -1; justify-self: start; margin: 8px 0 0; padding: 8px 14px;
+  background: var(--marker); color: var(--ink); font-weight: 600; max-width: 40rem;
+}
+#note:empty { visibility: hidden; }
+
+a { color: inherit; text-underline-offset: 3px; }
+:focus-visible { outline: 3px solid var(--marker); outline-offset: 2px; }
+
+#use { margin-top: 56px; max-width: 46rem; }
+h2 { margin: 0 0 12px; font-size: 1.5rem; }
+pre { margin: 0 0 12px; padding: 14px 16px; overflow-x: auto; background: var(--ink); border-radius: 4px; font-size: 0.9rem; line-height: 1.6; }
+
+@media (max-width: 1000px) {
+  /* Show the PDFs right below the text, before the extra choices. */
+  main { display: flex; flex-direction: column; align-items: stretch; gap: 6px; }
+  form { display: contents; }
+  #sheets { order: 1; margin-bottom: 28px; }
+  .extra { order: 2; }
+}
+@media (max-width: 640px) {
+  body { padding-top: 24px; }
+  header { margin-bottom: 24px; }
+  #sheets { grid-template-columns: minmax(0, 1fr); }
+}

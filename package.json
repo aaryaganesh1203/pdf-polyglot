@@ -1,0 +1,62 @@
+{
+  "name": "pdf-polyglot",
+  "version": "0.1.0",
+  "description": "Correct text in any language for pdf-lib: 30 tested, from Spanish and Chinese to Arabic, Hindi and Thai.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aaryaganesh1203/pdf-polyglot.git"
+  },
+  "engines": {
+    "node": ">=20.17"
+  },
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    }
+  },
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "test": "node --test test/polyglot.test.js"
+  },
+  "dependencies": {
+    "bidi-js": "^1.1.0",
+    "harfbuzzjs": "^1.6.4",
+    "linebreak": "^2.2.0"
+  },
+  "devDependencies": {
+    "@cantoo/pdf-lib": "^2.11.1",
+    "pdf-lib": "^1.17.1"
+  },
+  "peerDependencies": {
+    "@cantoo/pdf-lib": "^2.11.1",
+    "pdf-lib": "^1.17.1"
+  },
+  "peerDependenciesMeta": {
+    "pdf-lib": {
+      "optional": true
+    },
+    "@cantoo/pdf-lib": {
+      "optional": true
+    }
+  },
+  "keywords": [
+    "pdf",
+    "pdf-lib",
+    "arabic",
+    "hebrew",
+    "hindi",
+    "tamil",
+    "thai",
+    "rtl",
+    "bidi",
+    "i18n",
+    "fonts",
+    "harfbuzz",
+    "text-shaping"
+  ]
+}

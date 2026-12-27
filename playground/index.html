@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>pdf-polyglot: see your language in a PDF</title>
+    <meta name="description" content="Paste text in any of 30 languages and compare the PDF that pdf-lib makes with and without pdf-polyglot." />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' fill='%23175c4c'/><rect x='4' y='3' width='8' height='10' fill='white'/></svg>" />
+    <link rel="stylesheet" href="./src/style.css" />
+    <script type="module" src="./src/main.js"></script>
+  </head>
+  <body>
+    <header>
+      <h1>See your language in a PDF, before and after the fix</h1>
+      <p>
+        Many apps make PDFs with pdf-lib, which breaks some languages. pdf-polyglot is a free add-on that fixes them.
+        Everything runs in your browser, and your text stays there.
+      </p>
+    </header>
+
+    <main>
+      <form id="controls">
+        <label for="language">Language</label>
+        <select id="language"></select>
+
+        <label for="text">Your text</label>
+        <textarea id="text" rows="3" dir="auto" maxlength="600" spellcheck="false"></textarea>
+
+        <label for="tool" class="extra">Compare with</label>
+        <select id="tool" class="extra">
+          <option value="pdf-lib">pdf-lib</option>
+          <option value="fork">@cantoo/pdf-lib, the maintained version</option>
+        </select>
+
+        <label for="font" class="extra">Your own font (.ttf, optional)</label>
+        <input id="font" class="extra" type="file" accept=".ttf" />
+      </form>
+
+      <section id="sheets" aria-label="The two PDFs">
+        <figure id="before">
+          <figcaption>Without pdf-polyglot</figcaption>
+          <div class="paper"><canvas role="img"></canvas><p class="message">Making the PDF</p></div>
+          <a class="download" hidden>Download this PDF</a>
+        </figure>
+        <figure id="after">
+          <figcaption>With pdf-polyglot</figcaption>
+          <div class="paper"><canvas role="img"></canvas><p class="message">Making the PDF</p></div>
+          <a class="download" hidden>Download this PDF</a>
+        </figure>
+        <p id="note" role="status"></p>
+      </section>
+    </main>
+
+    <section id="use">
+      <h2>Use it in your app</h2>
+      <pre><code>npm install github:aaryaganesh1203/pdf-polyglot pdf-lib</code></pre>
+      <pre><code>import { embedPolyglotFont } from 'pdf-polyglot';
+
+const font = embedPolyglotFont(pdfDoc, ttfBytes);
+font.drawText(page, text, { x: 50, y: 700, size: 12, maxWidth: 300 });</code></pre>
+      <p>
+        This is an early version. If your language looks wrong in the second PDF, please report it.
+        <a id="repo" hidden>Code and bug reports on GitHub</a>
+      </p>
+    </section>
+  </body>
+</html>
