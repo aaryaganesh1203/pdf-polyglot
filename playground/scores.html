@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>pdf-polyglot scores: 30 languages against pdf-lib</title>
+    <meta name="description" content="How much text in 30 languages is drawn correctly by pdf-lib, with and without pdf-polyglot." />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' fill='%23175c4c'/><rect x='4' y='3' width='8' height='10' fill='white'/></svg>" />
+    <link rel="stylesheet" href="./src/style.css" />
+    <link rel="stylesheet" href="./src/scores.css" />
+    <script type="module" src="./src/scores.js"></script>
+  </head>
+  <body>
+    <header>
+      <h1>How much text comes out right</h1>
+      <p><span id="count"></span> sentences in 30 languages, drawn into PDFs and compared with correct drawings of the same text. A word counts when it comes out right.</p>
+    </header>
+
+    <dl id="overall">
+      <div class="ours"><dt>With pdf-polyglot</dt><dd data-tool="pdf-polyglot"></dd></div>
+      <div><dt>pdf-lib alone</dt><dd data-tool="pdf-lib"></dd></div>
+      <div class="other"><dt>@cantoo/pdf-lib, the maintained version</dt><dd data-tool="cantoo-pdf-lib"></dd></div>
+    </dl>
+
+    <p id="exact">
+      Counting only words that are exact to the last dot and accent: <span data-tool="pdf-polyglot"></span> with
+      pdf-polyglot, <span data-tool="pdf-lib"></span> with pdf-lib, <span data-tool="cantoo-pdf-lib"></span> with the
+      maintained version.
+    </p>
+
+    <section id="install">
+      <pre><code>npm install github:aaryaganesh1203/pdf-polyglot pdf-lib</code></pre>
+      <p><a href="./index.html">Try it with your own text</a></p>
+    </section>
+
+    <section id="languages">
+      <h2>Each language</h2>
+      <p>40 sentences each. The languages pdf-lib struggles with most come first.</p>
+      <table>
+        <thead>
+          <tr><th scope="col">Language</th><th scope="col">pdf-lib</th><th scope="col">With pdf-polyglot</th><th scope="col">Maintained version</th></tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+
+    <section id="method">
+      <h2>How this was measured</h2>
+      <p>
+        The text is the first 40 sentences (long ones split, at most 120 characters) of the Universal Declaration of Human
+        Rights in each language. Each line is cut into word-size pieces, and each piece is compared with the same text drawn
+        by MuPDF and by Windows' text engine; the better match counts. The headline figure forgives small differences, such
+        as a dot placed a little too high. A line that makes a tool crash counts as 0.
+      </p>
+      <p>
+        This text has almost no numbers. In our separate invoice test, pdf-lib also printed digits backwards inside Arabic
+        and Hebrew lines.
+      </p>
+      <p>
+        Limits: we wrote this test ourselves, it uses one Noto font per language, the text is formal, and native readers
+        have not checked the results. You can rerun it from the <a href="https://github.com/aaryaganesh1203/pdf-polyglot/tree/main/benchmark">benchmark folder</a>.
+      </p>
+    </section>
+  </body>
+</html>

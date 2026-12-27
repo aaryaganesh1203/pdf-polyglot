@@ -1,0 +1,25 @@
+/* The three results, the fix on a sheet of paper. */
+#overall { display: flex; flex-wrap: wrap; align-items: end; gap: 24px 48px; margin: 0 0 32px; }
+#overall div { display: flex; flex-direction: column-reverse; }
+#overall dt { font-weight: 600; max-width: 14rem; }
+#overall dd { margin: 0; font-weight: 800; font-size: clamp(3rem, 9vw, 5.5rem); line-height: 1; letter-spacing: -0.03em; }
+#overall .ours { padding: 16px 24px; background: var(--paper); color: var(--ink); box-shadow: 0 1px 0 #0d3a30, 3px 5px 0 #10493c; }
+#overall .other dd { font-size: clamp(1.8rem, 5vw, 3rem); }
+
+#exact, #install, #method { max-width: 46rem; }
+#install pre { white-space: pre-wrap; overflow-wrap: anywhere; }
+#languages { margin: 48px 0; max-width: 60rem; }
+table { width: 100%; border-collapse: collapse; background: var(--paper); color: var(--ink); }
+th, td { padding: 9px 14px; text-align: left; border-bottom: 1px solid #d5e3de; }
+thead th { font-size: 0.9rem; vertical-align: bottom; }
+tbody th { font-weight: 700; }
+td { width: 25%; }
+.bar { display: block; height: 7px; margin-top: 4px; background: #e3ece9; }
+.bar::before { content: ''; display: block; width: var(--share); height: 100%; background: var(--pen); }
+.pdf-polyglot .bar::before { background: var(--mat); }
+.cantoo-pdf-lib .bar::before { background: #7d948d; }
+
+@media (max-width: 640px) {
+  th, td { padding: 8px 6px; font-size: 0.85rem; overflow-wrap: anywhere; }
+  thead th { font-size: 0.75rem; }
+}

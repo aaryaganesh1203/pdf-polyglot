@@ -1,0 +1,718 @@
+{
+ "sentences": 1200,
+ "overall": {
+  "pdf-polyglot": {
+   "drawn": 100.0,
+   "exact": 100.0,
+   "copied": 99.8,
+   "perfect": 1200,
+   "lines": 1200
+  },
+  "pdf-lib": {
+   "drawn": 66.6,
+   "exact": 65.1,
+   "copied": 73.3,
+   "perfect": 530,
+   "lines": 1200
+  },
+  "cantoo-pdf-lib": {
+   "drawn": 95.2,
+   "exact": 89.6,
+   "copied": 94.3,
+   "perfect": 960,
+   "lines": 1200
+  }
+ },
+ "languages": {
+  "Spanish": {
+   "pdf-polyglot": {
+    "drawn": 100.0,
+    "exact": 100.0,
+    "copied": 100.0,
+    "perfect": 40,
+    "lines": 40
+   },
+   "pdf-lib": {
+    "drawn": 100.0,
+    "exact": 100.0,
+    "copied": 100.0,
+    "perfect": 40,
+    "lines": 40
+   },
+   "cantoo-pdf-lib": {
+    "drawn": 100.0,
+    "exact": 100.0,
+    "copied": 100.0,
+    "perfect": 40,
+    "lines": 40
+   }
+  },
+  "French": {
+   "pdf-polyglot": {
+    "drawn": 100.0,
+    "exact": 100.0,
+    "copied": 100.0,
+    "perfect": 40,
+    "lines": 40
+   },
+   "pdf-lib": {
+    "drawn": 100.0,
+    "exact": 100.0,
+    "copied": 100.0,
+    "perfect": 40,
+    "lines": 40
+   },
+   "cantoo-pdf-lib": {
+    "drawn": 100.0,
+    "exact": 100.0,
+    "copied": 100.0,
+    "perfect": 40,
+    "lines": 40
+   }
+  },
+  "German": {
+   "pdf-polyglot": {
+    "drawn": 100.0,
+    "exact": 100.0,
+    "copied": 100.0,
+    "perfect": 40,
+    "lines": 40
+   },
+   "pdf-lib": {
+    "drawn": 100.0,
+    "exact": 100.0,
+    "copied": 100.0,
+    "perfect": 40,
+    "lines": 40
+   },
+   "cantoo-pdf-lib": {
+    "drawn": 100.0,
+    "exact": 100.0,
+    "copied": 100.0,
+    "perfect": 40,
+    "lines": 40
+   }
+  },
+  "Polish": {
+   "pdf-polyglot": {
+    "drawn": 100.0,
+    "exact": 100.0,
+    "copied": 100.0,
+    "perfect": 40,
+    "lines": 40
+   },
+   "pdf-lib": {
+    "drawn": 100.0,
+    "exact": 100.0,
+    "copied": 100.0,
+    "perfect": 40,
+    "lines": 40
+   },
+   "cantoo-pdf-lib": {
+    "drawn": 100.0,
+    "exact": 100.0,
+    "copied": 100.0,
+    "perfect": 40,
+    "lines": 40
+   }
+  },
+  "Turkish": {
+   "pdf-polyglot": {
+    "drawn": 100.0,
+    "exact": 100.0,
+    "copied": 100.0,
+    "perfect": 40,
+    "lines": 40
+   },
+   "pdf-lib": {
+    "drawn": 100.0,
+    "exact": 100.0,
+    "copied": 100.0,
+    "perfect": 40,
+    "lines": 40
+   },
+   "cantoo-pdf-lib": {
+    "drawn": 100.0,
+    "exact": 100.0,
+    "copied": 100.0,
+    "perfect": 40,
+    "lines": 40
+   }
+  },
+  "Vietnamese": {
+   "pdf-polyglot": {
+    "drawn": 100.0,
+    "exact": 100.0,
+    "copied": 100.0,
+    "perfect": 40,
+    "lines": 40
+   },
+   "pdf-lib": {
+    "drawn": 99.5,
+    "exact": 96.8,
+    "copied": 100.0,
+    "perfect": 37,
+    "lines": 40
+   },
+   "cantoo-pdf-lib": {
+    "drawn": 99.8,
+    "exact": 98.3,
+    "copied": 100.0,
+    "perfect": 39,
+    "lines": 40
+   }
+  },
+  "Russian": {
+   "pdf-polyglot": {
+    "drawn": 100.0,
+    "exact": 100.0,
+    "copied": 100.0,
+    "perfect": 40,
+    "lines": 40
+   },
+   "pdf-lib": {
+    "drawn": 100.0,
+    "exact": 100.0,
+    "copied": 100.0,
+    "perfect": 40,
+    "lines": 40
+   },
+   "cantoo-pdf-lib": {
+    "drawn": 100.0,
+    "exact": 100.0,
+    "copied": 100.0,
+    "perfect": 40,
+    "lines": 40
+   }
+  },
+  "Ukrainian": {
+   "pdf-polyglot": {
+    "drawn": 100.0,
+    "exact": 100.0,
+    "copied": 100.0,
+    "perfect": 40,
+    "lines": 40
+   },
+   "pdf-lib": {
+    "drawn": 100.0,
+    "exact": 100.0,
+    "copied": 100.0,
+    "perfect": 40,
+    "lines": 40
+   },
+   "cantoo-pdf-lib": {
+    "drawn": 100.0,
+    "exact": 100.0,
+    "copied": 100.0,
+    "perfect": 40,
+    "lines": 40
+   }
+  },
+  "Greek": {
+   "pdf-polyglot": {
+    "drawn": 100.0,
+    "exact": 100.0,
+    "copied": 100.0,
+    "perfect": 40,
+    "lines": 40
+   },
+   "pdf-lib": {
+    "drawn": 100.0,
+    "exact": 100.0,
+    "copied": 100.0,
+    "perfect": 40,
+    "lines": 40
+   },
+   "cantoo-pdf-lib": {
+    "drawn": 100.0,
+    "exact": 100.0,
+    "copied": 100.0,
+    "perfect": 40,
+    "lines": 40
+   }
+  },
+  "Armenian": {
+   "pdf-polyglot": {
+    "drawn": 100.0,
+    "exact": 100.0,
+    "copied": 100.0,
+    "perfect": 40,
+    "lines": 40
+   },
+   "pdf-lib": {
+    "drawn": 94.3,
+    "exact": 91.6,
+    "copied": 89.8,
+    "perfect": 14,
+    "lines": 40
+   },
+   "cantoo-pdf-lib": {
+    "drawn": 100.0,
+    "exact": 100.0,
+    "copied": 100.0,
+    "perfect": 40,
+    "lines": 40
+   }
+  },
+  "Chinese": {
+   "pdf-polyglot": {
+    "drawn": 100.0,
+    "exact": 100.0,
+    "copied": 100.0,
+    "perfect": 40,
+    "lines": 40
+   },
+   "pdf-lib": {
+    "drawn": 100.0,
+    "exact": 100.0,
+    "copied": 100.0,
+    "perfect": 40,
+    "lines": 40
+   },
+   "cantoo-pdf-lib": {
+    "drawn": 100.0,
+    "exact": 100.0,
+    "copied": 100.0,
+    "perfect": 40,
+    "lines": 40
+   }
+  },
+  "Japanese": {
+   "pdf-polyglot": {
+    "drawn": 100.0,
+    "exact": 100.0,
+    "copied": 100.0,
+    "perfect": 40,
+    "lines": 40
+   },
+   "pdf-lib": {
+    "drawn": 97.5,
+    "exact": 97.5,
+    "copied": 100.0,
+    "perfect": 23,
+    "lines": 40
+   },
+   "cantoo-pdf-lib": {
+    "drawn": 97.5,
+    "exact": 97.5,
+    "copied": 100.0,
+    "perfect": 23,
+    "lines": 40
+   }
+  },
+  "Korean": {
+   "pdf-polyglot": {
+    "drawn": 100.0,
+    "exact": 100.0,
+    "copied": 100.0,
+    "perfect": 40,
+    "lines": 40
+   },
+   "pdf-lib": {
+    "drawn": 77.3,
+    "exact": 76.9,
+    "copied": 78.2,
+    "perfect": 0,
+    "lines": 40
+   },
+   "cantoo-pdf-lib": {
+    "drawn": 100.0,
+    "exact": 100.0,
+    "copied": 100.0,
+    "perfect": 40,
+    "lines": 40
+   }
+  },
+  "Georgian": {
+   "pdf-polyglot": {
+    "drawn": 100.0,
+    "exact": 100.0,
+    "copied": 100.0,
+    "perfect": 40,
+    "lines": 40
+   },
+   "pdf-lib": {
+    "drawn": 100.0,
+    "exact": 100.0,
+    "copied": 100.0,
+    "perfect": 40,
+    "lines": 40
+   },
+   "cantoo-pdf-lib": {
+    "drawn": 100.0,
+    "exact": 100.0,
+    "copied": 100.0,
+    "perfect": 40,
+    "lines": 40
+   }
+  },
+  "Amharic": {
+   "pdf-polyglot": {
+    "drawn": 100.0,
+    "exact": 100.0,
+    "copied": 100.0,
+    "perfect": 40,
+    "lines": 40
+   },
+   "pdf-lib": {
+    "drawn": 79.0,
+    "exact": 78.4,
+    "copied": 100.0,
+    "perfect": 3,
+    "lines": 40
+   },
+   "cantoo-pdf-lib": {
+    "drawn": 79.0,
+    "exact": 78.4,
+    "copied": 100.0,
+    "perfect": 3,
+    "lines": 40
+   }
+  },
+  "Bengali": {
+   "pdf-polyglot": {
+    "drawn": 100.0,
+    "exact": 100.0,
+    "copied": 99.9,
+    "perfect": 40,
+    "lines": 40
+   },
+   "pdf-lib": {
+    "drawn": 35.5,
+    "exact": 29.7,
+    "copied": 63.3,
+    "perfect": 1,
+    "lines": 40
+   },
+   "cantoo-pdf-lib": {
+    "drawn": 77.6,
+    "exact": 42.8,
+    "copied": 76.5,
+    "perfect": 6,
+    "lines": 40
+   }
+  },
+  "Gujarati": {
+   "pdf-polyglot": {
+    "drawn": 100.0,
+    "exact": 100.0,
+    "copied": 100.0,
+    "perfect": 40,
+    "lines": 40
+   },
+   "pdf-lib": {
+    "drawn": 46.9,
+    "exact": 46.0,
+    "copied": 68.1,
+    "perfect": 0,
+    "lines": 40
+   },
+   "cantoo-pdf-lib": {
+    "drawn": 100.0,
+    "exact": 99.6,
+    "copied": 94.3,
+    "perfect": 40,
+    "lines": 40
+   }
+  },
+  "Punjabi": {
+   "pdf-polyglot": {
+    "drawn": 100.0,
+    "exact": 100.0,
+    "copied": 100.0,
+    "perfect": 40,
+    "lines": 40
+   },
+   "pdf-lib": {
+    "drawn": 0.0,
+    "exact": 0.0,
+    "copied": 0.0,
+    "perfect": 0,
+    "lines": 40
+   },
+   "cantoo-pdf-lib": {
+    "drawn": 100.0,
+    "exact": 94.1,
+    "copied": 91.9,
+    "perfect": 40,
+    "lines": 40
+   }
+  },
+  "Telugu": {
+   "pdf-polyglot": {
+    "drawn": 100.0,
+    "exact": 100.0,
+    "copied": 100.0,
+    "perfect": 40,
+    "lines": 40
+   },
+   "pdf-lib": {
+    "drawn": 9.1,
+    "exact": 8.6,
+    "copied": 21.9,
+    "perfect": 0,
+    "lines": 40
+   },
+   "cantoo-pdf-lib": {
+    "drawn": 97.5,
+    "exact": 93.7,
+    "copied": 94.6,
+    "perfect": 32,
+    "lines": 40
+   }
+  },
+  "Kannada": {
+   "pdf-polyglot": {
+    "drawn": 100.0,
+    "exact": 100.0,
+    "copied": 100.0,
+    "perfect": 40,
+    "lines": 40
+   },
+   "pdf-lib": {
+    "drawn": 23.9,
+    "exact": 21.6,
+    "copied": 52.2,
+    "perfect": 0,
+    "lines": 40
+   },
+   "cantoo-pdf-lib": {
+    "drawn": 99.5,
+    "exact": 99.5,
+    "copied": 91.1,
+    "perfect": 37,
+    "lines": 40
+   }
+  },
+  "Malayalam": {
+   "pdf-polyglot": {
+    "drawn": 100.0,
+    "exact": 100.0,
+    "copied": 100.0,
+    "perfect": 40,
+    "lines": 40
+   },
+   "pdf-lib": {
+    "drawn": 15.8,
+    "exact": 14.3,
+    "copied": 18.9,
+    "perfect": 0,
+    "lines": 40
+   },
+   "cantoo-pdf-lib": {
+    "drawn": 98.5,
+    "exact": 91.8,
+    "copied": 88.9,
+    "perfect": 39,
+    "lines": 40
+   }
+  },
+  "Sinhala": {
+   "pdf-polyglot": {
+    "drawn": 100.0,
+    "exact": 100.0,
+    "copied": 100.0,
+    "perfect": 40,
+    "lines": 40
+   },
+   "pdf-lib": {
+    "drawn": 0.0,
+    "exact": 0.0,
+    "copied": 0.0,
+    "perfect": 0,
+    "lines": 40
+   },
+   "cantoo-pdf-lib": {
+    "drawn": 100.0,
+    "exact": 100.0,
+    "copied": 90.2,
+    "perfect": 40,
+    "lines": 40
+   }
+  },
+  "Khmer": {
+   "pdf-polyglot": {
+    "drawn": 100.0,
+    "exact": 100.0,
+    "copied": 100.0,
+    "perfect": 40,
+    "lines": 40
+   },
+   "pdf-lib": {
+    "drawn": 29.0,
+    "exact": 27.9,
+    "copied": 26.8,
+    "perfect": 1,
+    "lines": 40
+   },
+   "cantoo-pdf-lib": {
+    "drawn": 93.8,
+    "exact": 88.0,
+    "copied": 83.0,
+    "perfect": 17,
+    "lines": 40
+   }
+  },
+  "Burmese": {
+   "pdf-polyglot": {
+    "drawn": 100.0,
+    "exact": 100.0,
+    "copied": 100.0,
+    "perfect": 40,
+    "lines": 40
+   },
+   "pdf-lib": {
+    "drawn": 56.7,
+    "exact": 49.6,
+    "copied": 99.9,
+    "perfect": 3,
+    "lines": 40
+   },
+   "cantoo-pdf-lib": {
+    "drawn": 56.7,
+    "exact": 49.6,
+    "copied": 100.0,
+    "perfect": 3,
+    "lines": 40
+   }
+  },
+  "Persian": {
+   "pdf-polyglot": {
+    "drawn": 100.0,
+    "exact": 100.0,
+    "copied": 97.9,
+    "perfect": 40,
+    "lines": 40
+   },
+   "pdf-lib": {
+    "drawn": 17.0,
+    "exact": 12.9,
+    "copied": 48.3,
+    "perfect": 0,
+    "lines": 40
+   },
+   "cantoo-pdf-lib": {
+    "drawn": 72.8,
+    "exact": 35.1,
+    "copied": 72.4,
+    "perfect": 1,
+    "lines": 40
+   }
+  },
+  "Arabic": {
+   "pdf-polyglot": {
+    "drawn": 100.0,
+    "exact": 100.0,
+    "copied": 98.9,
+    "perfect": 40,
+    "lines": 40
+   },
+   "pdf-lib": {
+    "drawn": 19.4,
+    "exact": 12.3,
+    "copied": 21.1,
+    "perfect": 0,
+    "lines": 40
+   },
+   "cantoo-pdf-lib": {
+    "drawn": 86.2,
+    "exact": 27.7,
+    "copied": 69.6,
+    "perfect": 10,
+    "lines": 40
+   }
+  },
+  "Hebrew": {
+   "pdf-polyglot": {
+    "drawn": 100.0,
+    "exact": 100.0,
+    "copied": 100.0,
+    "perfect": 40,
+    "lines": 40
+   },
+   "pdf-lib": {
+    "drawn": 99.6,
+    "exact": 99.6,
+    "copied": 100.0,
+    "perfect": 38,
+    "lines": 40
+   },
+   "cantoo-pdf-lib": {
+    "drawn": 99.6,
+    "exact": 99.6,
+    "copied": 100.0,
+    "perfect": 38,
+    "lines": 40
+   }
+  },
+  "Hindi": {
+   "pdf-polyglot": {
+    "drawn": 100.0,
+    "exact": 100.0,
+    "copied": 100.0,
+    "perfect": 40,
+    "lines": 40
+   },
+   "pdf-lib": {
+    "drawn": 50.9,
+    "exact": 46.9,
+    "copied": 72.5,
+    "perfect": 1,
+    "lines": 40
+   },
+   "cantoo-pdf-lib": {
+    "drawn": 99.0,
+    "exact": 92.0,
+    "copied": 88.1,
+    "perfect": 35,
+    "lines": 40
+   }
+  },
+  "Tamil": {
+   "pdf-polyglot": {
+    "drawn": 100.0,
+    "exact": 100.0,
+    "copied": 100.0,
+    "perfect": 40,
+    "lines": 40
+   },
+   "pdf-lib": {
+    "drawn": 57.0,
+    "exact": 54.9,
+    "copied": 43.4,
+    "perfect": 0,
+    "lines": 40
+   },
+   "cantoo-pdf-lib": {
+    "drawn": 99.5,
+    "exact": 99.5,
+    "copied": 90.8,
+    "perfect": 37,
+    "lines": 40
+   }
+  },
+  "Thai": {
+   "pdf-polyglot": {
+    "drawn": 100.0,
+    "exact": 100.0,
+    "copied": 100.0,
+    "perfect": 40,
+    "lines": 40
+   },
+   "pdf-lib": {
+    "drawn": 89.1,
+    "exact": 88.9,
+    "copied": 96.5,
+    "perfect": 9,
+    "lines": 40
+   },
+   "cantoo-pdf-lib": {
+    "drawn": 100.0,
+    "exact": 100.0,
+    "copied": 98.6,
+    "perfect": 40,
+    "lines": 40
+   }
+  }
+ }
+}

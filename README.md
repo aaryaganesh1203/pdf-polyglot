@@ -14,28 +14,29 @@ Tested with 30 languages:
 
 ### Scores
 
-40 lines in 31 languages: Article 1 of the Universal Declaration of Human Rights in
-30 languages, and 10 invoice lines with prices, numbers and brackets.
+40 sentences from the Universal Declaration of Human Rights in each of 30 languages,
+1,200 in all. [Every language, side by side](https://aaryaganesh1203.github.io/pdf-polyglot/scores.html).
 
-| | Drawn correctly | Copied correctly | Lines drawn with no mistakes |
-|---|---|---|---|
-| **pdf-polyglot** 0.1.0 | 100% | 99.8% | 40 of 40 |
-| @cantoo/pdf-lib 2.11.1 | 93.2% | 94.9% | 28 of 40 |
-| pdf-lib 1.17.1 | 66.1% | 73.6% | 16 of 40 |
+| | Drawn correctly | Exact to every dot and accent | Copied correctly | Sentences with no mistakes |
+|---|---|---|---|---|
+| **pdf-polyglot** 0.1.0 | 100% | 100% | 99.8% | 1,200 of 1,200 |
+| @cantoo/pdf-lib 2.11.1 | 95.2% | 89.6% | 94.3% | 960 of 1,200 |
+| pdf-lib 1.17.1 | 66.6% | 65.1% | 73.3% | 530 of 1,200 |
 
 - **Drawn correctly:** each line is cut into word-size pieces and compared with the
   same line drawn by MuPDF and by Windows' own text engine. Every tool gets the
-  better of the two results.
+  better of the two results. Small differences, such as a dot placed a little too
+  high, are forgiven.
 - **Copied correctly:** the text that comes back when it is copied in Chrome's PDF engine.
-- pdf-lib crashes on 6 of the 40 lines, which count as 0. Without them it draws 77.8% correctly.
-- @cantoo/pdf-lib uses the setup its README recommends. Its mistakes are mostly in
-  Arabic, Persian, Hebrew with numbers, Bengali, Burmese and Amharic.
-- All three draw Spanish, French, German, Polish, Russian, Greek and Chinese correctly.
+- A sentence that makes a tool crash counts as 0. That happens to pdf-lib only.
+- @cantoo/pdf-lib uses the setup its README recommends.
 
-We wrote this test and the invoice lines ourselves, and used its first run to fix a bug in
-pdf-polyglot. It covers one font per language and has not been checked by native readers.
-Run it yourself: `cd benchmark && npm install && npm start`, then see `score.py`.
-The declaration texts come from [eric-muller/udhr](https://github.com/eric-muller/udhr).
+We wrote this test ourselves and used an earlier run of it to fix a bug in
+pdf-polyglot. MuPDF uses the same shaping engine as pdf-polyglot; judged by Windows
+alone, pdf-polyglot scores 99.8%. The test covers one font per language, has almost
+no numbers, and has not been checked by native readers. Run it yourself:
+`cd benchmark && npm install && npm start`, then see `score.py`.
+The texts come from [eric-muller/udhr](https://github.com/eric-muller/udhr).
 
 > Early version. If text in your language looks wrong, please open an issue with
 > the text and the font you used.
