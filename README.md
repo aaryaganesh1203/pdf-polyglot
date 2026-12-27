@@ -41,10 +41,8 @@ The texts come from [eric-muller/udhr](https://github.com/eric-muller/udhr).
 > Early version. If text in your language looks wrong, please open an issue with
 > the text and the font you used.
 
-Not on npm yet. Install it from GitHub:
-
 ```
-npm install github:aaryaganesh1203/pdf-polyglot pdf-lib
+npm install pdf-polyglot pdf-lib
 ```
 
 ```js
