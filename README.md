@@ -4,8 +4,11 @@
 
 An add-on for [pdf-lib](https://github.com/Hopding/pdf-lib) and
 [@cantoo/pdf-lib](https://www.npmjs.com/package/@cantoo/pdf-lib) that joins
-letters, orders right-to-left text and wraps lines correctly. Tested with 30
-languages:
+letters, orders right-to-left text and wraps lines correctly.
+
+**[Try it with your own text](https://aaryaganesh1203.github.io/pdf-polyglot/)**, in your browser.
+
+Tested with 30 languages:
 
 ![The same line in 30 languages, drawn with pdf-polyglot, pdf-lib and @cantoo/pdf-lib](languages.png)
 
